@@ -5,7 +5,7 @@
 
 > How a program buys on a person's instructions — with limits and proof of the result.
 
-**6 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-11-10**: [1 note after the cutoff](../../Timeline/Outdated-facts.md)
+**6 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-11-30**: [2 notes after the cutoff](../../Timeline/Outdated-facts.md)
 
 ## In this chapter
 
@@ -285,6 +285,9 @@ A public Reddit case adds a practical question: the author IndianDownUnder descr
 ### Four different kinds of evidence
 
 **Identity** answers "which subject or component is presented." **Authentication** answers "how it was verified who presented the data." **Authorization** answers "which action is permitted." **Accountability** answers "who is responsible for the consequences and what evidence is available." These concepts are linked, but none of them replaces the others.
+
+> [!NOTE]
+> **Update 2026-11-24 · United Kingdom.** The FCA expects firms using AI agents to understand their autonomy and risks, retain accountable management, and consider agent identity, consent, liability and controls when accepting agent-instructed payments. [FCA — Our approach to Agentic AI, 2026-11-24](https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai). [Week 48](../../Timeline/2026-W48.md).
 
 A signature with the agent's key confirms that this key was used. To link the signature to a company, you need a trusted registry or issuer. To link the company to a specific customer instruction, you need delegation. To permit spending, you need verified constraints. To establish civil liability, a JSON with the principal's name is not enough.
 
