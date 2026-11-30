@@ -504,3 +504,13 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P07-S043-20261110`; **accessed_at:** 2026-11-10 Asia/Makassar; **access:** full_text, direct_page; the sign-up page was also read.
 - **reviewed_scope:** News brief and the sign-up page.
 - **limitations:** A vendor statement; the sign-up page still calls the product a pilot that is not available commercially. Added by the weekly timeline, [Week 43](../../Timeline/2026-W43.md).
+
+### P07-S044 — FCA: Our approach to Agentic AI
+
+- **URL:** [FCA](https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai).
+- **source_class / document_kind:** `regulator` / supervisory expectations. **Publisher:** Financial Conduct Authority.
+- **published_at:** 2026-11-24. **effective_from:** existing regulatory obligations discussed.
+- **jurisdiction / scope:** United Kingdom, agentic products in financial services.
+- **snapshot_id:** `P07-S044-20261130`. **accessed_at:** 2026-11-30 Asia/Makassar. **access:** direct HTML.
+- **reviewed_scope:** Regulated activities, firm and senior management responsibility, agent identity, consent and payment instructions.
+- **limitations:** Application depends on the activities and arrangements. [Week 48](../../Timeline/2026-W48.md).
