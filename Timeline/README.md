@@ -10,6 +10,7 @@ When a change makes a statement in a lesson outdated, the lesson keeps its text 
 
 | Week | Dates | Events | Lesson notes |
 |---|---|---|---|
+| [Week 49](2026-W49.md) | 2026-11-30 … 2026-12-06 | 17 | 2 |
 | [Week 48](2026-W48.md) | 2026-11-23 … 2026-11-29 | 9 | 1 |
 | [Week 47](2026-W47.md) | 2026-11-16 … 2026-11-22 | 16 | 2 |
 | [Week 46](2026-W46.md) | 2026-11-09 … 2026-11-15 | 13 | 1 |

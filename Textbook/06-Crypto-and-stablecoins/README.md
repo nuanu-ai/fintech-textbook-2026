@@ -5,7 +5,7 @@
 
 > Blockchain payments, exchange into ordinary money, liquidity and central bank digital currencies.
 
-**8 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-11-23**: [6 notes after the cutoff](../../Timeline/Outdated-facts.md)
+**8 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-07**: [7 notes after the cutoff](../../Timeline/Outdated-facts.md)
 
 ## In this chapter
 
@@ -342,6 +342,9 @@ Below are the six geographies of the main structure. The status column is limite
 ### What this could change in payments
 
 Merchant acceptance requires a merchant identifier, a compatible interface, invoice data, and rules for finality and refunds — even if the debtor on the money is the central bank. Wholesale CBDC can be used for the cash leg of settlement against securities or another currency. But the atomicity of a technical exchange does not by itself establish rights to the delivered asset or cross-border legal finality.
+
+> [!NOTE]
+> **Update 2026-12-03 · EU, digital euro.** The ECB and EPC agreed to reuse EPC QR-code and Verification of Payee standards for online digital euro payments. SEPA Request to Pay remains under assessment. [ECB — ECB to reuse European Payments Council payment standards for digital euro transactions, 2026-12-03](https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html). [Week 49](../../Timeline/2026-W49.md).
 
 An offline payment poses a separate problem: how to transfer value without a constant connection and without allowing the same amount to be spent twice. Options include a secure device, limits, later synchronization and loss allocation. The specific design determines the trade-off between accessibility, privacy and control; a stated offline capability does not mean unlimited anonymous transfer. In the CBUAE primer, offline use and an intermediated architecture are treated as elements of a system under development. [CBUAE Policy Paper 1/2025, design sections](https://centralbank.ae/media/lczb23l4/cbdc-short-report_july.pdf) [P06-C035].
 
