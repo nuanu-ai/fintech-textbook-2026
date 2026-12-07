@@ -369,3 +369,13 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P02-S046-20261116`. **Accessed:** 2026-11-16 Asia/Makassar. **Access:** direct HTML.
 - **reviewed_scope:** Launch date, operating hours, ISO 20022 data, participation and fraud services.
 - **limitations:** Availability depends on participation and rollout. [Week 46](../../Timeline/2026-W46.md).
+
+### P02-S047 — Federal Reserve: FedNow intermediary-transfer final rule announcement
+
+- **URL:** [Federal Reserve announcement](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm).
+- **source_class / document_kind:** `regulator` / final-rule announcement. **Publisher:** Federal Reserve Board.
+- **published_at:** 2026-12-01. **effective_from:** 30 days after Federal Register publication.
+- **jurisdiction / scope:** United States, FedNow intermediary transfers.
+- **snapshot_id:** `P02-S047-20261207`. **accessed_at:** 2026-12-07 Asia/Makassar. **access:** direct HTML.
+- **reviewed_scope:** Final rule, intermediary and correspondent-bank use cases, effective-date formula.
+- **limitations:** Announcement only; exact calendar effective date not independently established. [Week 49](../../Timeline/2026-W49.md).

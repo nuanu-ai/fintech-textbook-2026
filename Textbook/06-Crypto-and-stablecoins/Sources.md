@@ -567,3 +567,13 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P06-S040-20261123`. **accessed_at:** 2026-11-23 Asia/Makassar. **access:** direct text.
 - **reviewed_scope:** Publication date, S$100 million four-week issue on 2026-11-06, wholesale CBDC settlement and planned expansion.
 - **limitations:** Limited wholesale trial. Publication follows the underlying issue date. [Week 47](../../Timeline/2026-W47.md).
+
+### P06-S041 — ECB: ECB to reuse European Payments Council payment standards for digital euro transactions
+
+- **URL:** [ECB announcement](https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html).
+- **source_class / document_kind:** `regulator` / memorandum announcement. **Publisher:** European Central Bank.
+- **published_at:** 2026-12-03. **effective_from:** not_applicable.
+- **jurisdiction / scope:** Eurosystem, online digital euro payment standards.
+- **snapshot_id:** `P06-S041-20261207`. **accessed_at:** 2026-12-07 Asia/Makassar. **access:** direct HTML.
+- **reviewed_scope:** QR-code and Verification of Payee reuse; Request to Pay assessment.
+- **limitations:** Technical preparation, not an issuance decision or retail launch. [Week 49](../../Timeline/2026-W49.md).
