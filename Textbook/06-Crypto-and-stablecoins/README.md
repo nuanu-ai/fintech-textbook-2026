@@ -5,7 +5,7 @@
 
 > Blockchain payments, exchange into ordinary money, liquidity and central bank digital currencies.
 
-**8 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-07**: [7 notes after the cutoff](../../Timeline/Outdated-facts.md)
+**8 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-21**: [9 notes after the cutoff](../../Timeline/Outdated-facts.md)
 
 ## In this chapter
 
@@ -339,9 +339,15 @@ Below are the six geographies of the main structure. The status column is limite
 > [!NOTE]
 > **Update 2026-09-15 · EU, digital euro.** The ECB opened a call for online and mobile merchants to join a digital euro pilot for payments in remote commerce. The pilot is expected to start in the second half of 2027, last 12 months and use a beta version of the digital euro without legal tender status. The decision on issuance still comes only after the EU legislation is adopted. Source: [ECB — Call for online and mobile merchants to participate in digital euro pilot now open, 2026-09-15](https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews260915.en.html). Details: [Week 38](../../Timeline/2026-W38.md).
 
+> [!NOTE]
+> **Update 2026-12-10 · EU, digital euro.** Council and Parliament negotiators reached political agreement on the single currency package. The texts still need finalisation and formal endorsement; first issuance remains an ECB decision. [Council — single currency package agreement, 2026-12-10](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/). [Week 50](../../Timeline/2026-W50.md).
+
 ### What this could change in payments
 
 Merchant acceptance requires a merchant identifier, a compatible interface, invoice data, and rules for finality and refunds — even if the debtor on the money is the central bank. Wholesale CBDC can be used for the cash leg of settlement against securities or another currency. But the atomicity of a technical exchange does not by itself establish rights to the delivered asset or cross-border legal finality.
+
+> [!NOTE]
+> **Update 2026-12-15 · Hong Kong.** HKEX and HKMA launched wholesale e-HKD advance margin payments for eligible clearing participants during after-hours derivatives trading. [HKMA — after-hours margin payment launch, 2026-12-15](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5). [Week 51](../../Timeline/2026-W51.md).
 
 > [!NOTE]
 > **Update 2026-12-03 · EU, digital euro.** The ECB and EPC agreed to reuse EPC QR-code and Verification of Payee standards for online digital euro payments. SEPA Request to Pay remains under assessment. [ECB — ECB to reuse European Payments Council payment standards for digital euro transactions, 2026-12-03](https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html). [Week 49](../../Timeline/2026-W49.md).

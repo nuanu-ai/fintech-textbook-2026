@@ -514,3 +514,13 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P07-S044-20261130`. **accessed_at:** 2026-11-30 Asia/Makassar. **access:** direct HTML.
 - **reviewed_scope:** Regulated activities, firm and senior management responsibility, agent identity, consent and payment instructions.
 - **limitations:** Application depends on the activities and arrangements. [Week 48](../../Timeline/2026-W48.md).
+
+### P07-S045 — wevm: mppx 0.22.9 release
+
+- **URL:** [Primary source](https://github.com/wevm/mppx/releases/tag/mppx%400.22.9).
+- **source_class / document_kind:** `specification_repository` / SDK release notes. **Publisher:** wevm.
+- **published_at:** 2026-12-08. **effective_from:** implementation release.
+- **jurisdiction / scope:** Global; mppx clients and Tempo/Zone settlement recovery.
+- **snapshot_id:** `P07-S045-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Reservation commitment and already-broadcast credential handling.
+- **limitations:** Publisher-reported implementation, not execution-tested or a new MPP specification edition. [Week 50](../../Timeline/2026-W50.md).

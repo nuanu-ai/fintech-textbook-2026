@@ -5,7 +5,7 @@
 
 > Who is allowed to provide a payment service, and to whom they are answerable.
 
-**9 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-11-23**: [9 notes after the cutoff](../../Timeline/Outdated-facts.md)
+**9 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-21**: [12 notes after the cutoff](../../Timeline/Outdated-facts.md)
 
 ## In this chapter
 
@@ -250,6 +250,9 @@ The operator takes on significantly more functions: accounting, reconciliation, 
 > [!IMPORTANT]
 > **Outdated as of 2026-10-23 · P01-C009.** The text above says the confirmed OCC document of 2026-02-25 is a proposal. Now: the Office of the Comptroller of the Currency (OCC) published its final rule implementing the GENIUS Act for entities under its jurisdiction on 2026-10-23, effective 2027-01-18, the date already stated in Treasury's interim final rule; it covers OCC-supervised issuers only. Source: [Federal Register 2026-21706 — Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the OCC, 2026-10-23](https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the). Details: [Week 43](../../Timeline/2026-W43.md).
 
+> [!NOTE]
+> **Update 2026-12-14 · United States.** The FDIC published its GENIUS Act final rule for approved stablecoin-issuing subsidiaries of FDIC-supervised banks and related custody activities, effective 2027-01-18. [FDIC — final rule 2026-25361, 2026-12-14](https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm). [Week 51](../../Timeline/2026-W51.md).
+
 **Acquiring, payout and partnership.** A card acquirer accepts a merchant under its own contract and scheme conditions; access to ACH or another bank payout cannot be inferred from card acceptance. The engineer must establish who submits the instruction to the bank, which account is debited and which event confirms the credit to the recipient. The bank's responsibility for outsourced functions remains within the limits of applicable law; the interagency guidance explicitly covers the entire life cycle of third-party relationships. [P01-S035, Overview](https://www.federalreserve.gov/frrs/guidance/interagency-guidance-on-third-party-relationships.htm).
 
 **Worked example.** A service sells a "USD wallet", but the customer signs only the service's terms. A bank is named in the footer, while the balance is kept by the service. This product cannot be called a bank deposit just because a bank is present. Classification requires the account agreement, title to the funds, the service's authority, the state-by-state perimeter and the insolvency treatment. These are the specific remaining questions for counsel; the question "is fintech legal in the US?" is too broad. Consumer EFT rights are discussed further in 1.9; a merchant-quality dispute and an unauthorized transfer are different things.
@@ -262,6 +265,9 @@ The operator takes on significantly more functions: accounting, reconciliation, 
 
 > [!NOTE]
 > **Update 2026-10-29 · P01-C011.** The Council of the EU adopted its position at first reading on PSD3 and the PSR on 2026-10-29. The two texts are Council positions. Parliament's second reading and publication were still ahead at that stage. Source: [Council of the EU — 8543/1/26 REV 1, 2026-11-04](https://data.consilium.europa.eu/doc/document/ST-8543-2026-REV-1/en/pdf). Details: [Week 44](../../Timeline/2026-W44.md).
+
+> [!NOTE]
+> **Update 2026-12-15 · P01-C011.** Parliament approved PSD3 and the PSR at second reading. This review did not establish Official Journal publication or calendar application dates. [Parliament — PSD3 tracker](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0209%28COD%29), [PSR tracker](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0210%28COD%29), decisions dated 2026-12-15. [Week 51](../../Timeline/2026-W51.md).
 
 **Crypto and stablecoin.** MiCA distinguishes EMTs referencing a single official currency, ARTs and other in-scope crypto-assets; a tokenized financial instrument cannot automatically be analyzed as a MiCA token. For EMTs, the issuer's status and the rules on monetary value matter; for a CASP, the service. ESMA explicitly confirmed that the maximum grandfathering period ended on 2026-07-01, and some countries ended it earlier. An old national VASP registration does not by itself confirm MiCA authorization as of September 2026. Also, the license of one group company does not extend to the others. [P01-S005, recitals 18–22 and Art. 48](https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80808); [P01-S006, pp. 1–3](https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf).
 
@@ -279,6 +285,9 @@ The operator takes on significantly more functions: accounting, reconciliation, 
 **Crypto/stablecoin.** For each product, issuance, custody, transfers and systemic status are examined separately. FCA PS26/10 (June 2026) contains final rules for issuing non-systemic UK-issued qualifying stablecoins; §1.2 links the scope to the issuer's activity under Article 9M. However, the attached instruments set **2027-10-25** as the date of entry into force. So as of the 2026-09-15 cutoff, the publication of final rules does not yet mean that they apply. Nor is it a general authorization for any stablecoin checkout. [P01-S062, Summary, §1.2 and Commencement, PDF pp. 63, 98](https://www.fca.org.uk/publication/policy/ps26-10.pdf) [P01-C051].
 
 The joint BoE/FCA paper of 2026-06-30 separately discusses supervision of systemic issuers and the transition to it; the consultation is open until 2026-09-30. The final FCA document does not turn the proposals of the BoE and of the joint consultation into rules in force. [P01-S010, introductory status](https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers).
+
+> [!NOTE]
+> **Update 2026-12-15 · P01-C012.** The BoE published final systemic-sterling-stablecoin policy and code text. Formal making of the Code still depends on enabling statutory powers; a further joint-regime document is planned for 2027. [BoE — final systemic-stablecoin policy, 2026-12-15](https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-policy-statement-and-code-of-practice). [Week 51](../../Timeline/2026-W51.md).
 
 > [!NOTE]
 > **Update 2026-09-16 · United Kingdom.** The FCA published final guidance on when cryptoasset activities need FCA authorization (PS26/18). Existing registrations do not convert automatically. The authorization gateway for firms seeking transitional arrangements opens on 2026-09-30 and closes on 2027-02-28; the new regime starts on 2027-10-25. Source: [FCA — PS26/18: Cryptoasset perimeter guidance, 2026-09-16](https://www.fca.org.uk/publications/policy-statements/ps26-18-cryptoasset-perimeter-guidance). Details: [Week 38](../../Timeline/2026-W38.md).

@@ -577,3 +577,23 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P06-S041-20261207`. **accessed_at:** 2026-12-07 Asia/Makassar. **access:** direct HTML.
 - **reviewed_scope:** QR-code and Verification of Payee reuse; Request to Pay assessment.
 - **limitations:** Technical preparation, not an issuance decision or retail launch. [Week 49](../../Timeline/2026-W49.md).
+
+### P06-S042 — Council: digital euro package political agreement
+
+- **URL:** [Primary source](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/).
+- **source_class / document_kind:** `regulator` / negotiation announcement. **Publisher:** Council of the European Union.
+- **published_at:** 2026-12-10. **effective_from:** not_applicable.
+- **jurisdiction / scope:** EU; single currency package.
+- **snapshot_id:** `P06-S042-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Political agreement, final endorsement still required, ECB issuance decision.
+- **limitations:** Agreement is not a final published act or an issuance decision. [Week 50](../../Timeline/2026-W50.md).
+
+### P06-S043 — HKMA: wholesale e-HKD margin payment launch
+
+- **URL:** [Primary source](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5).
+- **source_class / document_kind:** `regulator` / launch announcement. **Publisher:** Hong Kong Monetary Authority.
+- **published_at:** 2026-12-15. **effective_from:** 2026-12-15 launch.
+- **jurisdiction / scope:** Hong Kong; eligible derivatives clearing participants.
+- **snapshot_id:** `P06-S043-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Wholesale e-HKD, 24/7 operation and advance margin during after-hours trading.
+- **limitations:** No general retail availability inferred. [Week 51](../../Timeline/2026-W51.md).

@@ -5,7 +5,7 @@
 
 > How a program buys on a person's instructions — with limits and proof of the result.
 
-**6 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-11-30**: [2 notes after the cutoff](../../Timeline/Outdated-facts.md)
+**6 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-21**: [3 notes after the cutoff](../../Timeline/Outdated-facts.md)
 
 ## In this chapter
 
@@ -175,6 +175,9 @@ Paying for each API call is convenient as a contractual unit, but not always eff
 3. **Payment session/channel:** the client secures a limit in advance and then signs interim claims. Money settlement is aggregated, but the consumption counter and disputes about the last confirmed volume become critical.
 
 An MPP Tempo session describes a unidirectional channel with on-chain escrow and off-chain vouchers. A growing signed value makes it possible to settle sequential consumption without a separate network operation for each step. This is a more complex state model than a one-time charge; the user's budget, the deposit and the amount already earned by the merchant are all different things. [P07-S008]
+
+> [!NOTE]
+> **Update 2026-12-08 · MPP implementation.** mppx 0.22.9 keeps Zone spending reservations committed during settlement recovery and prevents specified clients from making a second payment after an already broadcast credential. This is SDK behaviour. [wevm — release 0.22.9, 2026-12-08](https://github.com/wevm/mppx/releases/tag/mppx%400.22.9). [Week 50](../../Timeline/2026-W50.md).
 
 **Example.** A user deposited 5.00 USDC into a teaching channel. The service costs 0.002 USDC per unit. For 800 units the accumulated claim is 1.60; for 1,000 units it is 2.00. The second value is cumulative: you cannot add the vouchers up as 1.60 + 2.00 and debit 3.60. After final settlement the merchant is owed 2.00, and the deposit remainder of 3.00 is returned under the channel's rules. Locking these 5.00 reduced the availability of the funds before the final spend of 2.00 arose.
 
