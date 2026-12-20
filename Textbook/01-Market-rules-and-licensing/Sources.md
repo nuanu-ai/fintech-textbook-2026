@@ -237,3 +237,33 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P01-S073-20261123`. **accessed_at:** 2026-11-23 Asia/Makassar. **access:** direct text.
 - **reviewed_scope:** Purpose, existing deposit definitions, legal and economic substance, and resulting deposit treatment.
 - **limitations:** General guidance. Product-specific legal characterisation depends on the facts. [Week 47](../../Timeline/2026-W47.md).
+
+### P01-S074 — FDIC: GENIUS Act final rule 2026-25361
+
+- **URL:** [Primary source](https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm).
+- **source_class / document_kind:** `regulator` / final rule. **Publisher:** Federal Deposit Insurance Corporation.
+- **published_at:** 2026-12-14. **effective_from:** 2027-01-18.
+- **jurisdiction / scope:** United States; FDIC-supervised issuers and custodians.
+- **snapshot_id:** `P01-S074-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Summary, approval perimeter, prudential/custody coverage and effective date.
+- **limitations:** Partial reading; not the full 97-page rule. [Week 51](../../Timeline/2026-W51.md).
+
+### P01-S075 — BoE: final systemic sterling stablecoin policy
+
+- **URL:** [Primary source](https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-policy-statement-and-code-of-practice).
+- **source_class / document_kind:** `regulator` / final policy and code text. **Publisher:** Bank of England.
+- **published_at:** 2026-12-15. **effective_from:** formal making depends on enabling powers.
+- **jurisdiction / scope:** United Kingdom; issuers recognised as systemic.
+- **snapshot_id:** `P01-S075-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Publication, backing assets, issuance guardrail and section 1.6 sequencing.
+- **limitations:** Final policy does not itself establish a code already formally made or in force. [Week 51](../../Timeline/2026-W51.md).
+
+### P01-S076 — European Parliament: PSD3 and PSR second-reading trackers
+
+- **URL:** [Primary source](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0209%28COD%29). Additional tracker: [PSR](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0210%28COD%29).
+- **source_class / document_kind:** `regulator` / legislative procedure trackers. **Publisher:** European Parliament.
+- **published_at:** not stated; event date 2026-12-15. **effective_from:** not established.
+- **jurisdiction / scope:** EU; PSD3 and PSR.
+- **snapshot_id:** `P01-S076-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Both trackers record second-reading decisions on 15 December.
+- **limitations:** PSD3 status field is inconsistent with later key-event rows. OJ/application dates not certified. [Week 51](../../Timeline/2026-W51.md).
