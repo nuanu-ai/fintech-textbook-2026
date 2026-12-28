@@ -5,7 +5,7 @@
 
 > Blockchain payments, exchange into ordinary money, liquidity and central bank digital currencies.
 
-**8 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-21**: [9 notes after the cutoff](../../Timeline/Outdated-facts.md)
+**8 lessons** · Knowledge cutoff: **15 September 2026** · [Sources](Sources.md) · [Fact-check and limitations](../../Fact-check/Results.md) · Updated **2026-12-28**: [10 notes after the cutoff](../../Timeline/Outdated-facts.md)
 
 ## In this chapter
 
@@ -35,6 +35,9 @@ The question "do you accept crypto?" cannot be answered with sufficient technica
 For a token on an EVM network, a ticker is not enough: any developer can give their contract a similar name. An acceptance profile must contain the network and chain ID, the address of the verified contract, the number of decimal places, the recipient address, the permitted transfer method and the version of the confirmation rules. For other architectures the identifier may be a mint or another network object. The wallet address answers the question "where", the contract answers "what", and the network answers "in which ledger". The same address string on two networks does not create a single balance. These distinctions are needed before the payment form is shown, not only when an error is being investigated.
 
 **Stablecoin** is the name of a class of assets that aim to maintain a relatively stable price. It does not define a single legal structure. USDC and USDT have different issuers, contracts, reserve compositions and terms of direct redemption. In an algorithmic project, maintaining the price may rely on exchange into another market token. BTC and ETH have no issuer promise to redeem each token for a fixed number of dollars. Consequently, accepting "100 units" of each of these assets creates different risks.
+
+> [!NOTE]
+> **Update 2026-12-21.** Tokenized deposits on Hazel remain liabilities of the issuing member bank. On 21 December the founders opened applications from domestic banks subject to membership approval; stablecoin capabilities were described as a future phase. [Vantage Bank and Custodia — Hazel bank onboarding, 2026-12-21](https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html). [Week 52](../../Timeline/2026-W52.md).
 
 In the EU, the category **e-money token, EMT** is defined by reference to a single official currency; MiCA separately regulates public offers and issuers. This is a territorial legal classification, not a property of all tokens priced around one dollar. [MiCA, Art. 3(1)(7)](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-3-definitions), [Art. 48](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-48-requirements-offer-public-or) [P06-C001]. Singapore's MAS announced its own framework for certain single-currency stablecoins in August 2023. That announcement by itself does not prove that an arbitrary token has already been recognized as MAS-regulated or that all provisions have entered into force. [MAS primary release](https://www.sgpc.gov.sg/api/file/getfile/Media%20Release_MAS%20Finalises%20Stablecoin%20Regulatory%20Framework.pdf?path=/sgpcmedia/media_releases/mas/press_release/P-20230815-2/attachment/Media+Release_MAS+Finalises+Stablecoin+Regulatory+Framework.pdf) [P06-C002].
 

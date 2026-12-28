@@ -434,3 +434,4 @@ Rows are appended by the weekly [timeline](../../Timeline/README.md). The lesson
 | 2026-12-03 | lesson 6.8 | Digital euro memorandum reuses EPC QR-code and Verification of Payee standards; Request to Pay remains under assessment | `updated` | P06-S041 | [Week 49](../../Timeline/2026-W49.md) |
 | 2026-12-10 | P06-C029 /6.8 | Political digital euro package agreement; formal endorsement and ECB issuance decision remain separate steps | `updated` | P06-S042 | [Week 50](../../Timeline/2026-W50.md) |
 | 2026-12-15 | lesson 6.8 | HKEX/HKMA launched a wholesale e-HKD solution for eligible participants' after-hours advance margin deposits | `updated` | P06-S043 | [Week 51](../../Timeline/2026-W51.md) |
+| 2026-12-21 | lesson 6.1 | Hazel opens bank onboarding; tokenized deposits remain bank liabilities | `updated` | P06-S044 | [Week 52](../../Timeline/2026-W52.md) |
