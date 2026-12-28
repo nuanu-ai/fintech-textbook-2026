@@ -510,3 +510,4 @@ Rows are appended by the weekly [timeline](../../Timeline/README.md). The lesson
 | 2026-10-20 | P07-C007 /7.2 | Mastercard opened Early Access for Agent Pay for Machines (APIs, toolkit, sandbox); the product is still labelled a pilot, not commercially available; Mastercard says it builds on x402 | `updated` | P07-S043 | [Week 43](../../Timeline/2026-W43.md) |
 | 2026-11-24 | lesson 7.6 | FCA expectations for agent identity, consent, accountability and controls in agent-instructed payments | `updated` | P07-S044 | [Week 48](../../Timeline/2026-W48.md) |
 | 2026-12-08 | lesson 7.3 | mppx 0.22.9 preserves Zone reservations during recovery and prevents specified duplicate-payment retries | `updated` | P07-S045 | [Week 50](../../Timeline/2026-W50.md) |
+| 2026-12-24 | lesson 7.3 | mppx 0.24.1 preserves reconciliation data and reuses credentials after uncertain outcomes | `updated` | P07-S046 | [Week 52](../../Timeline/2026-W52.md) |

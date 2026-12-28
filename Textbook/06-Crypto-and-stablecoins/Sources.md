@@ -597,3 +597,13 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P06-S043-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
 - **reviewed_scope:** Wholesale e-HKD, 24/7 operation and advance margin during after-hours trading.
 - **limitations:** No general retail availability inferred. [Week 51](../../Timeline/2026-W51.md).
+
+### P06-S044 — Vantage Bank and Custodia: Hazel bank onboarding
+
+- **URL:** [Primary source](https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html).
+- **source_class / document_kind:** `company` / publisher release. **Publisher:** Vantage Bank and Custodia.
+- **published_at:** 2026-12-21.
+- **jurisdiction / scope:** United States; approved member banks.
+- **snapshot_id:** `P06-S044-20261228`. **accessed_at:** 2026-12-28 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** Tokenized deposits on Hazel remain liabilities of the issuing member bank. On 21 December the founders opened applications from domestic banks subject to membership approval; stablecoin capabilities were described as a future phase.
+- **limitations:** Publisher claims; no independent operational test. [Week 52](../../Timeline/2026-W52.md).

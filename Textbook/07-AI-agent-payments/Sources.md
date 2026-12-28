@@ -524,3 +524,13 @@ Cards appended by the weekly [timeline](../../Timeline/README.md). They follow t
 - **snapshot_id:** `P07-S045-20261221`. **accessed_at:** 2026-12-21 Asia/Makassar. **access:** direct public text.
 - **reviewed_scope:** Reservation commitment and already-broadcast credential handling.
 - **limitations:** Publisher-reported implementation, not execution-tested or a new MPP specification edition. [Week 50](../../Timeline/2026-W50.md).
+
+### P07-S046 — wevm: mppx 0.24.1 release
+
+- **URL:** [Primary source](https://github.com/wevm/mppx/releases/tag/mppx%400.24.1).
+- **source_class / document_kind:** `implementation` / publisher release. **Publisher:** wevm.
+- **published_at:** 2026-12-24.
+- **jurisdiction / scope:** Global; mppx SDK implementation.
+- **snapshot_id:** `P07-S046-20261228`. **accessed_at:** 2026-12-28 Asia/Makassar. **access:** direct public text.
+- **reviewed_scope:** mppx 0.24.1 reports an unknown broadcast outcome without a fresh challenge and retries the same credential, preserving information for reconciliation. This is implementation behaviour reported by the maintainer, not a change independently tested here.
+- **limitations:** Publisher claims; no independent operational test. [Week 52](../../Timeline/2026-W52.md).
